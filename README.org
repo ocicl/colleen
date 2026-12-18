@@ -4,7 +4,7 @@ Common Lisp IRC bot with a modular framework.
 
 |---------+------------------------------------------------|
 | source  | git:https://codeberg.org/Shinmera/colleen.git |
-| commit  | 46fbf35                                        |
+| commit  | ed98955                                        |
 | systems | colleen                                        |
 |---------+------------------------------------------------|
 
